@@ -1,29 +1,36 @@
 # Manfred Engler
 
-Backend developer · Chile  
-Estudiante de Ing. Civil Informática · COO en Shoesing
+**Líder Técnico en IA · Senior Backend Developer · Chile**
+
++8 años en desarrollo de software — 5 en backend e IA, 4 en fullstack.  
++2 años especializados en IA generativa, arquitecturas event-driven y datos.
+
+Actualmente lidero plataformas de IA generativa en producción para el sector financiero —
+Speech Analytics, automatización de reportes y habilitación de equipos con LLMs.
 
 ---
 
-## Stack
+## Stack principal
 
-**Backend** — Python · Go · Django · Flask · Node.js · Bash  
-**Bases de datos** — PostgreSQL · MongoDB  
-**Frontend** — TypeScript · Vue.js · Nuxt · Astro  
-**Infra** — Docker · Linux · Nginx · AWS · GCP
+**IA · GenAI** — Claude · Anthropic SDK · Gemini · Google ADK · MCP · GitHub Copilot  
+**Backend** — Python · FastAPI · Django · TypeScript · NestJS · Node.js · Go  
+**GCP** — Vertex AI · Cloud Run · BigQuery · Firestore · Pub/Sub · Cloud SQL  
+**Infra** — Docker · Linux · AWS · CI/CD  
+**Herramientas** — n8n · OpenAPI 3.1 · Genesys · SendGrid  
+**Prácticas** — Clean Architecture · SOLID · BDD · Event-driven · Microservicios
 
 ---
 
-## Proyectos y recursos
+## Proyectos públicos
 
 | | Repo | Sitio |
 |---|---|---|
 | **Portfolio** | — | [manfredengler.github.io](https://manfredengler.github.io/) |
-| **agents-stuff** — catálogo personal de skills, plugins, MCPs y hooks para agentes de IA | [repo](https://github.com/manfredengler/agents-stuff) | [sitio](https://manfredengler.github.io/agents-stuff/) |
-| **Claude Concepts** — guía de referencia del ecosistema Claude Code | [repo](https://github.com/manfredengler/Claude-examples) | [sitio](https://manfredengler.github.io/Claude-examples/) |
+| **agents-stuff** — catálogo de skills, agentes, MCPs y hooks para IA | [repo](https://github.com/manfredengler/agents-stuff) | [sitio](https://manfredengler.github.io/agents-stuff/) |
+| **Claude Concepts** — guía del ecosistema Claude Code (tools, hooks, skills, MCP, agents) | [repo](https://github.com/manfredengler/Claude-examples) | [sitio](https://manfredengler.github.io/Claude-examples/) |
 
 ---
 
 ## Contacto
 
-[linkedin.com/in/manfredengler](https://linkedin.com/in/manfredengler)
+[linkedin.com/in/ManfredEngler](https://linkedin.com/in/ManfredEngler) · manfred.engler.95@gmail.com
