@@ -33,4 +33,4 @@ Speech Analytics, automatización de reportes y habilitación de equipos con LLM
 
 ## Contacto
 
-[linkedin.com/in/ManfredEngler](https://linkedin.com/in/ManfredEngler) · manfred.engler.95@gmail.com
+[linkedin.com/in/ManfredEngler](https://linkedin.com/in/ManfredEngler)
