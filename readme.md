@@ -1,8 +1,8 @@
 # Manfred Engler
 
-**Líder Técnico en IA · Senior Backend Developer · Chile**
+**Líder Técnico en IA · Senior Backend Engineer · Chile**
 
-+8 años en desarrollo de software — 5 en backend e IA, 4 en fullstack.  
+Más de 7 años en desarrollo de software.  
 +2 años especializados en IA generativa, arquitecturas event-driven y datos.
 
 Actualmente lidero plataformas de IA generativa en producción para el sector financiero —
